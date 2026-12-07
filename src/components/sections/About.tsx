@@ -47,14 +47,20 @@ export async function About() {
               ponta a ponta: da modelagem do banco à última animação da tela.
             </p>
             <p>
+              Sou co-founder do{' '}
+              <strong className="text-fg font-medium">Flotte</strong>, um
+              sistema de gestão de frotas usado por mais de 30 prefeituras, e
+              desenvolvedor full stack na Telcomanager.
+            </p>
+            <p>
               A IA faz parte do meu fluxo de trabalho. Uso{' '}
               <strong className="text-fg font-medium">Claude Code</strong> e{' '}
               <strong className="text-fg font-medium">Codex</strong> no dia a
               dia, com agentes que me ajudam a explorar o código, implementar e
               testar. Trabalho com desenvolvimento orientado por especificação:
-              primeiro defino o que precisa ser feito, depois a IA executa. LLMs
-              também entram na revisão de código, mas toda mudança passa pela
-              minha revisão antes de entrar no projeto.
+              primeiro defino o que precisa ser feito e os testes, depois a IA
+              executa. LLMs também entram na revisão de código, mas toda mudança
+              passa pela minha revisão antes de entrar no projeto.
             </p>
           </Reveal>
 
