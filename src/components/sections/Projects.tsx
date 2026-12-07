@@ -15,7 +15,7 @@ export function Projects() {
               Trabalho <em>selecionado</em>.
             </>
           }
-          lead="Plataformas completas, ferramentas educacionais, sites e jogos. Cada card leva ao site ou ao código."
+          lead="Produtos em produção e plataformas completas. Cada card leva ao site ou ao código."
         />
         <div className="relative mx-auto hidden aspect-square w-full max-w-sm lg:block">
           <SectionObject kind="network" className="h-full w-full" />

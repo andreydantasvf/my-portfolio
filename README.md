@@ -9,7 +9,7 @@ Portfólio de desenvolvedor full stack JavaScript/TypeScript. Mostra experiênci
 ## Destaques
 
 - **Campo de partículas que acompanha o scroll.** Um único canvas three.js fica fixo atrás da página. Cada seção declara uma forma (`data-particles`) e as partículas migram entre elas: o logo pontilhado no hero, uma hélice dupla na experiência, uma onda na stack, um anel nos projetos.
-- **Experiência como árvore do git.** A carreira é desenhada como um `git log --graph`, com as branches `main`, `formacao` e `freelance` e animação de curva, nó e card ao rolar.
+- **Experiência como árvore do git.** A carreira é desenhada como um `git log --graph`, com as branches `main`, `formacao` e `flotte` e animação de curva, nó e card ao rolar.
 - **Objetos 3D por seção.** Rack de servidor, banco de dados e rede distribuída, renderizados só quando estão visíveis.
 - **Movimento cuidado.** Scroll suave com Lenis sincronizado ao GSAP ScrollTrigger, barra de rolagem própria que se enche de luz e cursor em mira. Com `prefers-reduced-motion`, tudo isso é desligado.
 - **Contato direto.** Formulário com EmailJS e currículo em PDF para download.

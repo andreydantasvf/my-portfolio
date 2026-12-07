@@ -9,6 +9,22 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: 'Flotte',
+    imgURL: '/projects/flotte.png',
+    details:
+      'Gestão de frotas para mais de 30 prefeituras e 3 mil veículos, com abastecimento validado por QR Code no posto.',
+    technologies: [
+      'Next.js',
+      'NestJS',
+      'PostgreSQL',
+      'TypeORM',
+      'Capacitor',
+      'Sentry',
+      'Better Stack'
+    ],
+    webLink: 'https://flotte.com.br'
+  },
+  {
     title: 'Patos Empregos',
     imgURL: '/projects/patosempregos.png',
     details:
@@ -37,7 +53,7 @@ export const projects: Project[] = [
       'TypeScript',
       'TailwindCSS',
       'Nest.js',
-      'TypeORM',
+      'Prisma',
       'PostgreSQL',
       'Redis',
       'BullMQ',

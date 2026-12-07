@@ -46,6 +46,8 @@ export const stackGroups: StackGroup[] = [
       'React',
       'Next.js',
       'React Native',
+      'Expo',
+      'Capacitor',
       'Redux',
       'Tailwind CSS',
       'Shadcn UI',
@@ -63,6 +65,7 @@ export const stackGroups: StackGroup[] = [
       'Python',
       'Flask',
       'FastAPI',
+      'Spring Boot',
       'REST',
       'WebSocket'
     ]
@@ -77,6 +80,7 @@ export const stackGroups: StackGroup[] = [
       'Prisma',
       'TypeORM',
       'Drizzle',
+      'Apache Druid',
       'GraphQL'
     ]
   },
@@ -89,7 +93,9 @@ export const stackGroups: StackGroup[] = [
       'AWS',
       'Google Cloud',
       'Azure',
-      'CI/CD'
+      'CI/CD',
+      'Sentry',
+      'Better Stack'
     ]
   },
   {
@@ -98,6 +104,9 @@ export const stackGroups: StackGroup[] = [
       'Claude Code',
       'Codex',
       'Agentes de IA',
+      'MCP',
+      'Integração de LLMs',
+      'Skills',
       'Spec-driven development',
       'Revisão de código com LLMs'
     ]
